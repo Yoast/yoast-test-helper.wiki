@@ -1,6 +1,6 @@
 1) Merge `develop` into `master`.
 
-2) Set the version using `grunt set-version --new-version=[VERSION]` & `grunt update-version`. Commit the changes.
+2) Set the version using `grunt set-version --new-version=[VERSION]` (e.g., `grunt set-version --new-version=1.1.0`) & `grunt update-version`. Commit the changes.
 
 3) Make the tag, e.g. `git tag -a 1.1.0 -m "1.1.0"`.
 
